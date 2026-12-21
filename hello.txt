@@ -3,3 +3,5 @@ Multi-Agent Pipeline
 Specialized agents—Contexto, Strategist, Coder, Surfer, and Summarizer—decompose engineering tasks from context gathering to verified execution.
 Architecture & Documentation
 Visualize system architecture, Entity-Relationship Diagrams (ERDs), database migrations, and interactive codebase documentation.
+End-to-End GitHub Workflow
+Works inside isolated microVMs to edit, test, commit, push branches, and raise Pull Requests directly through GitHub App integration.
