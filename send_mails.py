@@ -2,6 +2,8 @@ import smtplib
 from email.mime.multipart import MIMEMultipart
 from email.mime.text import MIMEText
 
+import utils.transport
+import utils.session
 # Config
 SMTP_SERVER = "smtp.gmail.com"
 SMTP_PORT = 587
